@@ -1,0 +1,180 @@
+{
+  "hybrid_weights": {
+    "demo": 0.5,
+    "icf": 1,
+    "content": 0.25,
+    "svd": 0
+  },
+  "ranking": [
+    {
+      "Method": "Random",
+      "Protocol": "Warm users (>=2 attractions)",
+      "n_users": 3135,
+      "HitRate": 0.18086124401913875,
+      "Precision": 0.03617224880382775,
+      "Recall": 0.18086124401913875,
+      "MAP": 0.08380116959064328,
+      "NDCG": 0.1075326280130903
+    },
+    {
+      "Method": "Popularity",
+      "Protocol": "Warm users (>=2 attractions)",
+      "n_users": 3135,
+      "HitRate": 0.783732057416268,
+      "Precision": 0.15674641148325358,
+      "Recall": 0.783732057416268,
+      "MAP": 0.49521531100478466,
+      "NDCG": 0.5670101395173233
+    },
+    {
+      "Method": "Demographic popularity+quality",
+      "Protocol": "Warm users (>=2 attractions)",
+      "n_users": 3135,
+      "HitRate": 0.7674641148325358,
+      "Precision": 0.15349282296650718,
+      "Recall": 0.7674641148325358,
+      "MAP": 0.5054598617756513,
+      "NDCG": 0.5706763476464383
+    },
+    {
+      "Method": "Item-based CF",
+      "Protocol": "Warm users (>=2 attractions)",
+      "n_users": 3135,
+      "HitRate": 0.7374800637958533,
+      "Precision": 0.14749601275917065,
+      "Recall": 0.7374800637958533,
+      "MAP": 0.44608187134502925,
+      "NDCG": 0.519019015278322
+    },
+    {
+      "Method": "User-based CF (k=50)",
+      "Protocol": "Warm users (>=2 attractions)",
+      "n_users": 3135,
+      "HitRate": 0.2755980861244019,
+      "Precision": 0.05511961722488038,
+      "Recall": 0.2755980861244019,
+      "MAP": 0.13280701754385965,
+      "NDCG": 0.1679188972757674
+    },
+    {
+      "Method": "SVD matrix factorisation (k=5)",
+      "Protocol": "Warm users (>=2 attractions)",
+      "n_users": 3135,
+      "HitRate": 0.3406698564593301,
+      "Precision": 0.06813397129186602,
+      "Recall": 0.3406698564593301,
+      "MAP": 0.2111961722488038,
+      "NDCG": 0.2429131974402086
+    },
+    {
+      "Method": "Content-based",
+      "Protocol": "Warm users (>=2 attractions)",
+      "n_users": 3135,
+      "HitRate": 0.5202551834130782,
+      "Precision": 0.10405103668261564,
+      "Recall": 0.5202551834130782,
+      "MAP": 0.2518341307814992,
+      "NDCG": 0.3172485884475115
+    },
+    {
+      "Method": "Hybrid (tuned)",
+      "Protocol": "Warm users (>=2 attractions)",
+      "n_users": 3135,
+      "HitRate": 0.8159489633173844,
+      "Precision": 0.16318979266347688,
+      "Recall": 0.8159489633173844,
+      "MAP": 0.5622488038277512,
+      "NDCG": 0.625266007806753
+    },
+    {
+      "Method": "Random",
+      "Protocol": "Cold start (new user, demographics only)",
+      "n_users": 5659,
+      "HitRate": 0.17140837603816927,
+      "Precision": 0.03428167520763385,
+      "Recall": 0.17140837603816927,
+      "MAP": 0.07938092713671438,
+      "NDCG": 0.1020002096780496
+    },
+    {
+      "Method": "Popularity",
+      "Protocol": "Cold start (new user, demographics only)",
+      "n_users": 5659,
+      "HitRate": 0.6829828591623962,
+      "Precision": 0.13659657183247925,
+      "Recall": 0.6829828591623962,
+      "MAP": 0.4279554691641633,
+      "NDCG": 0.4913680125817626
+    },
+    {
+      "Method": "Demographic popularity",
+      "Protocol": "Cold start (new user, demographics only)",
+      "n_users": 5659,
+      "HitRate": 0.7047181480827002,
+      "Precision": 0.14094362961654003,
+      "Recall": 0.7047181480827002,
+      "MAP": 0.463980679743182,
+      "NDCG": 0.5238796081786699
+    },
+    {
+      "Method": "Demographic popularity+quality",
+      "Protocol": "Cold start (new user, demographics only)",
+      "n_users": 5659,
+      "HitRate": 0.7041880190846439,
+      "Precision": 0.14083760381692878,
+      "Recall": 0.7041880190846439,
+      "MAP": 0.4642928668198151,
+      "NDCG": 0.5240195631000342
+    },
+    {
+      "Method": "Demographic + visit-mode + quality",
+      "Protocol": "Cold start (new user, demographics only)",
+      "n_users": 5659,
+      "HitRate": 0.7119632443894681,
+      "Precision": 0.14239264887789363,
+      "Recall": 0.7119632443894681,
+      "MAP": 0.4770159627731637,
+      "NDCG": 0.5353821668462451
+    }
+  ],
+  "rating": [
+    {
+      "Method": "Global mean",
+      "RMSE": 0.9369597117328704,
+      "MAE": 0.7383548205518025,
+      "n": 3967
+    },
+    {
+      "Method": "Item mean",
+      "RMSE": 0.8951902606178815,
+      "MAE": 0.7122758866628037,
+      "n": 3967
+    },
+    {
+      "Method": "Item-based CF",
+      "RMSE": 1.166943534311324,
+      "MAE": 0.8162463385275036,
+      "n": 3967
+    },
+    {
+      "Method": "User-based CF (k=50)",
+      "RMSE": 0.9838599553784475,
+      "MAE": 0.7685533264588886,
+      "n": 3967
+    },
+    {
+      "Method": "SVD matrix factorisation (k=5)",
+      "RMSE": 0.8940503407574476,
+      "MAE": 0.7111518211364615,
+      "n": 3967
+    },
+    {
+      "Method": "Blend (item mean + item CF + SVD)",
+      "RMSE": 0.8941038565905558,
+      "MAE": 0.7037278893091212,
+      "n": 3967
+    }
+  ],
+  "warm_users": 7934,
+  "cold_users": 5659
+}

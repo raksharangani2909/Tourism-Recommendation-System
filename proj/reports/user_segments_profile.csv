@@ -1,0 +1,5 @@
+segment,visits,avg_rating,n_attr,n_types,share_Business,share_Couples,share_Family,share_Friends,share_Solo,users,label
+0,4.15,4.15,3.47,3.1,0.01,0.44,0.27,0.19,0.08,2564,"Explorers (repeat, many attractions)"
+1,1.24,4.12,1.18,1.16,0.02,0.81,0.02,0.0,0.15,15493,Couples-led
+2,1.21,4.25,1.15,1.14,0.0,0.0,0.99,0.0,0.0,8808,Family-led
+3,1.32,4.17,1.21,1.19,0.0,0.03,0.02,0.94,0.01,6665,Friends-led

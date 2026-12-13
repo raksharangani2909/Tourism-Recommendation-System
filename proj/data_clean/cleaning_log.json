@@ -1,0 +1,36 @@
+{
+  "raw_rows": {
+    "transactions": 52930,
+    "users": 33530,
+    "cities": 9143,
+    "attractions_updated": 1698,
+    "attractions_original": 30
+  },
+  "city_names_case_fixed": 182,
+  "city_names_unknown": 9,
+  "country_names_case_fixed": 1,
+  "placeholder_countries": [
+    "Asia",
+    "Europe"
+  ],
+  "users_missing_city_before": 4,
+  "users_region_mismatch_country_table": 1,
+  "users_region_unspecified": 19,
+  "invalid_rating_rows": 0,
+  "invalid_month_rows": 0,
+  "invalid_year_rows": 0,
+  "duplicate_visits_removed": 3722,
+  "transactions_without_user": 0,
+  "transactions_without_attraction": 0,
+  "transactions_unknown_mode": 0,
+  "catalog_text_types_mapped": 1668,
+  "catalog_unmapped_types": 0,
+  "catalog_unknown_location": 4,
+  "catalog_duplicate_names": 134,
+  "master_nulls_after_cleaning": 0,
+  "clean_rows": 49208,
+  "rows_removed_total": 3722,
+  "users": 33530,
+  "attractions_rated": 30,
+  "attractions_total": 1698
+}
