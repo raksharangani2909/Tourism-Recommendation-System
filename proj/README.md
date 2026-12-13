@@ -24,7 +24,7 @@ Re-create everything from the raw Excel files (about 5 minutes on 2 CPU cores):
 | `src/04_recommender.py` | Recommender build and evaluation (warm and cold-start protocols) |
 | `src/features.py`, `src/recsys.py` | Reusable feature engineering and recommender code (also used by the app) |
 | `sql/business_queries.sql` | Seven business queries on `tourism.db` |
-| `app.py` | Streamlit app (Plan my trip / Dashboard / Model performance / About) |
+| `app.py` | Streamlit app (Plan my trip / Dashboard / Model performance / About) |APP link --> https://ian3kotcsag9jpvy9v7jws.streamlit.app/
 | `models/` | Trained models (`*.joblib`) |
 | `reports/` | Project report (.docx), metric tables (csv/json), figures |
 
